@@ -70,7 +70,7 @@ MonoBehaviour:
   m_text: "\u6211\uFF1A\uFF08\u7741\u5F00\u773C\u775B\uFF09\u8FD9\u2026\u2026\u8FD9\u91CC\u662F\u54EA\u513F\uFF1F"
   m_enableAdvanceTextProcess: 0
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 9d87d3c08bf958c45a16a8cd923b6ee3, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 354a1a6d5bc32b84ebbe15da4fa621d5, type: 2}
   m_sharedMaterial: {fileID: 4611987519107822858, guid: 9d87d3c08bf958c45a16a8cd923b6ee3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -134,7 +134,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!114 &414256192830325221

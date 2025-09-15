@@ -1176,9 +1176,6 @@ MonoBehaviour:
         m_PropertyPath: m_fontSize
         m_VariantData:
         - localeIdentifier:
-            m_Code: en
-          value: 36
-        - localeIdentifier:
             m_Code: zh-Hans
           value: 16
     - rid: 7702384962100527206
@@ -1186,9 +1183,6 @@ MonoBehaviour:
       data:
         m_PropertyPath: m_fontSizeBase
         m_VariantData:
-        - localeIdentifier:
-            m_Code: en
-          value: 36
         - localeIdentifier:
             m_Code: zh-Hans
           value: 16
@@ -2876,8 +2870,8 @@ MonoBehaviour:
   m_text: Exit
   m_enableAdvanceTextProcess: 0
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 9d87d3c08bf958c45a16a8cd923b6ee3, type: 2}
-  m_sharedMaterial: {fileID: 4611987519107822858, guid: 9d87d3c08bf958c45a16a8cd923b6ee3, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3767,6 +3761,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 534451923}
     m_Modifications:
+    - target: {fileID: 3330148985458449072, guid: d9477bee9e8a9e94381eceb0efe54acf, type: 3}
+      propertyPath: managedReferences[7702384962100527203].m_VariantData.Array.data[0].value
+      value: 
+      objectReference: {fileID: 11400000, guid: 354a1a6d5bc32b84ebbe15da4fa621d5, type: 2}
     - target: {fileID: 4482964305537089300, guid: d9477bee9e8a9e94381eceb0efe54acf, type: 3}
       propertyPath: m_text
       value: " \u8BBE\u5B9A"
