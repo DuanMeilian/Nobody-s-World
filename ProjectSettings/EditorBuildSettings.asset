@@ -15,7 +15,9 @@ EditorBuildSettings:
     path: Assets/Scenes/GameScene.scene
     guid: e8ff42e6e5a18794d92b88bb1b71f6b3
   m_BuildProfiles: []
-  m_configObjects: {}
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: e2ae9c0486d0787429673d362f6d9425, type: 2}
+    com.unity.localization.settings: {fileID: 11400000, guid: cf28a6428f551c44f93e6c5fee6992cc, type: 2}
   m_SlimFeaturesWeixinMiniGame:
     AllocateOverhead: 1
     DecompressASTC: 0

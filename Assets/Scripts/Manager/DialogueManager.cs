@@ -2,40 +2,61 @@ using UnityEngine;
 
 public class DialogueManager : MonoBehaviour
 {
+    // 公共静态属性，其他地方都通过 DialogueManager.instance 访问这个单例
+    public static DialogueManager instance { get; private set; }
 
-    //存档管理
-    private SaveManager saveManager;
-
-    //设定数据
-    private SettingManager settingManager;
-
+    #region 定义变量
+    // 声明需要赋值的字段，并加上[SerializeField]以便在Inspector中显示
+    [Header("DialogueManager Resource References")]
     //共通剧情文件
-    public TextAsset commonFile;
+    [SerializeField] private TextAsset commonFile;
+    // 一次对话信息
+    [SerializeField] private GameObject dialogueData;
 
     //对话信息的所在范围
-    public Transform dialogueTransform;
+    public Transform dialogueTransform { get; private set; }
+    #endregion
 
-    // 一张诗牌信息
-    public GameObject dialogueData;
-
-    //存档信息
-    private SaveData saveData;
-
+    #region 设置单例
     void Awake()
     {
-        saveManager = SaveManager.instance;
-        settingManager = SettingManager.instance;
-    }
+        // 检查实例是否已经存在
+        if (instance != null && instance != this)
+        {
+            // 如果已经存在一个实例，则销毁这个新创建的副本，确保只有一个实例存在。
+            Destroy(gameObject);
+        }
+        else
+        {
+            // 如果不存在，则将自己设为实例，并标记为跨场景不销毁。
+            instance = this;
+            DontDestroyOnLoad(gameObject);
 
-    void Start()
+            // 在这里进行管理器的初始化（例如加载存档、初始化数据）
+            InitializeGame();
+        }
+    }
+    #endregion
+
+    /// <summary>
+    /// 初始化信息
+    /// </summary>
+    private void InitializeGame()
     {
-        //读取设置信息
-        settingManager.LoadSettingData();
-        //读取存档
-        saveData = saveManager.LoadData(settingManager.saveDataTotal);
+        #region 初始化所需变量
+        GameManager gameManager = GameManager.instance;
+
+        SettingManager settingManager = gameManager.settingManager;
+        settingManager.LoadSettingData();//读取设置信息
+
+        SaveManager saveManager = gameManager.saveManager;
+        SaveData saveData = saveManager.LoadData(settingManager.saveDataTotal);//读取存档
+
+        dialogueTransform = GameObject.FindWithTag("DialogueContent").transform;
+        #endregion
 
         //当前玩家的进度处于第1~5天
-        if (saveData.day > 0 && saveData.day < 6) 
+        if (saveData.day > 0 && saveData.day < 6)
         {
             LoadTodayFirstMeg();
         }

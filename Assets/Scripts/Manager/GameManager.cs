@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -6,11 +7,13 @@ public class GameManager : MonoBehaviour
     // 公共静态属性，其他地方都通过 GameManager.instance 访问这个单例
     public static GameManager instance { get; private set; }
 
+    #region 定义变量
     // 存档管理
-    private SaveManager saveManager;
+    public SaveManager saveManager { get; private set; }
 
     //设定管理
-    private SettingManager settingManager;
+    public SettingManager settingManager { get; private set; }
+    #endregion
 
     #region 设置单例
     void Awake()

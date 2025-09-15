@@ -8,13 +8,17 @@ public class SettingManager : MonoBehaviour
     // 公共静态属性，其他地方都通过 SettingManager.instance 访问这个单例
     public static SettingManager instance { get; private set; }
 
-    const string SETTING_DATA_KEY = "Setting";
+    #region 常量
+    public const string SETTING_DATA_KEY = "Setting";
+    #endregion
 
+    #region 定义变量
     // 已存储存档数量
     public int saveDataTotal { get; private set; }
 
     // 语言
     public string language { get; private set; }
+    #endregion 
 
     #region 设置单例
     void Awake()

@@ -58,5 +58,3 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 989f679485a56a94ea29dacd804b9bd0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  saveDataNum: 0
-  language: "\u7B80\u4F53\u4E2D\u6587"
